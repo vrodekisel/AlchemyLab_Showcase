@@ -167,10 +167,50 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -795550130514530591, guid: ffa122186d5ed9f428fd4c550f966734, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 58f8cb8cba3fd9943ba9c97f8f55c7f7, type: 2}
+    - target: {fileID: -731033199207382101, guid: ffa122186d5ed9f428fd4c550f966734, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 21c010ff490d7b540863c5af156617c9, type: 2}
+    - target: {fileID: -326901026453090366, guid: ffa122186d5ed9f428fd4c550f966734, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 094fc9a2bdf7f174f80dfcad7bdd3566, type: 2}
+    - target: {fileID: 910436130219938011, guid: ffa122186d5ed9f428fd4c550f966734, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 58f8cb8cba3fd9943ba9c97f8f55c7f7, type: 2}
     - target: {fileID: 919132149155446097, guid: ffa122186d5ed9f428fd4c550f966734, type: 3}
       propertyPath: m_Name
       value: Mushroom_Bowl_Texturing
       objectReference: {fileID: 0}
+    - target: {fileID: 1115277704850543264, guid: ffa122186d5ed9f428fd4c550f966734, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 58f8cb8cba3fd9943ba9c97f8f55c7f7, type: 2}
+    - target: {fileID: 1380438427871323319, guid: ffa122186d5ed9f428fd4c550f966734, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 03fbdcc32885b494e8582da2deadcfa2, type: 2}
+    - target: {fileID: 1923752756097890796, guid: ffa122186d5ed9f428fd4c550f966734, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e63e05a26b149c04eafd28d39504d87b, type: 2}
+    - target: {fileID: 3018272405425132458, guid: ffa122186d5ed9f428fd4c550f966734, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7ef9fb68886cb1c439d55fe1ad72dbcf, type: 2}
+    - target: {fileID: 5035732806434976286, guid: ffa122186d5ed9f428fd4c550f966734, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 58f8cb8cba3fd9943ba9c97f8f55c7f7, type: 2}
+    - target: {fileID: 8048213793560270407, guid: ffa122186d5ed9f428fd4c550f966734, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 03fbdcc32885b494e8582da2deadcfa2, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
