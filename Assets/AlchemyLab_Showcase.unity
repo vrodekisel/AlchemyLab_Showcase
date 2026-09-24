@@ -1217,6 +1217,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8166580987750955581, guid: 2953b50fd470b174897dbe4d82a4a0cc, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3088b66f04ab83d438dafbe1c562a0cc, type: 2}
+    - target: {fileID: -6429005649341460471, guid: 2953b50fd470b174897dbe4d82a4a0cc, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2df5780a266914b4c94a3374e4c2be3e, type: 2}
+    - target: {fileID: -2445486497055310439, guid: 2953b50fd470b174897dbe4d82a4a0cc, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 1a5db9e481bb0dc4fb925ae82c196efd, type: 2}
     - target: {fileID: 919132149155446097, guid: 2953b50fd470b174897dbe4d82a4a0cc, type: 3}
       propertyPath: m_Name
       value: Candle_Texturing
