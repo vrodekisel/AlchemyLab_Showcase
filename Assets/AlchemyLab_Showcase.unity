@@ -1107,10 +1107,34 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -696475869689126607, guid: f1cb401c6783d564985b38ecf9331b11, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 225be4dcc190cb3419084acdab906dbd, type: 2}
+    - target: {fileID: 156949824594310805, guid: f1cb401c6783d564985b38ecf9331b11, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74f42caba3490924b875d90e5ea38013, type: 2}
     - target: {fileID: 919132149155446097, guid: f1cb401c6783d564985b38ecf9331b11, type: 3}
       propertyPath: m_Name
       value: Mortar_Texturing2
       objectReference: {fileID: 0}
+    - target: {fileID: 3040411000546889628, guid: f1cb401c6783d564985b38ecf9331b11, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 225be4dcc190cb3419084acdab906dbd, type: 2}
+    - target: {fileID: 5565483759355592013, guid: f1cb401c6783d564985b38ecf9331b11, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 225be4dcc190cb3419084acdab906dbd, type: 2}
+    - target: {fileID: 6889169901459590705, guid: f1cb401c6783d564985b38ecf9331b11, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74f42caba3490924b875d90e5ea38013, type: 2}
+    - target: {fileID: 7070778874493445714, guid: f1cb401c6783d564985b38ecf9331b11, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 225be4dcc190cb3419084acdab906dbd, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
